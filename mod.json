@@ -1,0 +1,6 @@
+{
+  "title": "ModUI配置中枢",
+  "description": "跨模组配置 API + 配置管理界面\n\n功能：\n- 标准化配置 API（Int/Float/Bool/String/Enum）\n- JSON 配置持久化\n- 配置管理界面（F6 打开）\n- 优雅降级支持",
+  "author": "TOKGOK",
+  "version": "1.0.0"
+}

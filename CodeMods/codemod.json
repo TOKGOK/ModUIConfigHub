@@ -1,0 +1,5 @@
+{
+  "dll": "ModUIConfigHub.dll",
+  "entryClass": "ModUIConfigHub.Main",
+  "displayName": "ModUI配置中枢"
+}
