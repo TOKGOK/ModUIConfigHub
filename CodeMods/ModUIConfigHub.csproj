@@ -10,7 +10,9 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <GameManagedPath Condition="'$(GameManagedPath)' == ''">D:\Program Files (x86)\Steam\steamapps\common\DemonLordJustABlock\DemonLordJustABlock_Data\Managed</GameManagedPath>
+    <!-- 编译时需设置 GameManagedPath 指向游戏 Managed 目录 -->
+    <!-- 示例: dotnet build -p:GameManagedPath="你的游戏路径\DemonLordJustABlock_Data\Managed" -->
+    <GameManagedPath Condition="'$(GameManagedPath)' == ''">$(GAME_MANAGED_PATH)</GameManagedPath>
   </PropertyGroup>
 
   <ItemGroup>

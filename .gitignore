@@ -1,14 +1,21 @@
+# Build
 obj/
 bin/
 *.dll
 *.pdb
 *.deps.json
+*.cache
+*.txt
 
+# IDE
 .vs/
 .vscode/
 *.user
 *.suo
+*.editorconfig
 
+# OS
 *.log
 *.tmp
 Thumbs.db
+.DS_Store

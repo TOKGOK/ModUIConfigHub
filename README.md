@@ -42,6 +42,13 @@ float dmg = ConfigAPIHelper.GetFloat("MyMod", "damage", 1.0f);
 
 - **F6** - 打开/关闭配置管理界面
 
+## 编译
+
+```bash
+cd CodeMods
+dotnet build -p:GameManagedPath="你的游戏路径\DemonLordJustABlock_Data\Managed"
+```
+
 ## 版本
 
 - V1.0.0 - 配置 API + F6 管理界面
